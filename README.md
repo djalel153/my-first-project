@@ -1,2 +1,4 @@
 # my-first-project
-my first project in github .i am learning how to use github .
+hey !my name is djalal.
+I am learniing GitHub and programing .
+My goal is to build useful projects .
